@@ -1,6 +1,6 @@
 # U.S. College Degree ROI & Student Debt Payback Calculator
 
-**Course:** DATA 3125 — Data Science Fundamentals (Fall 2026)  
+**Course:** DATA 3125: Data Science Fundamentals (Fall 2026)  
 **Author:** Temirlan Argynbay  
 **Data Sources:** U.S. Department of Education College Scorecard (Field of Study & Institution datasets) and U.S. Bureau of Labor Statistics (CPI-U Annual Averages)
 
