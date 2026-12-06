@@ -24,20 +24,20 @@ Evaluating the financial return on investment (ROI) of a U.S. Bachelor's degree 
 ```text
 .
 ├── README.md                                  # Project documentation and setup guide
-├── Codes/
-│   └── IP_ROI.ipynb                           # End-to-end Jupyter Notebook analysis
+├── Code/
+│   └── IP_ROI.ipynb                           # Jupyter Notebook analysis
 ├── Data/
 │   ├── Most-Recent-Cohorts-Field-of-Study.csv # Program-level Scorecard data (or sample)
 │   ├── Most-Recent-Cohorts-Institution.csv    # Institution-level Scorecard data (or sample)
 │   └── FieldOfStudyData*_PP.csv               # Historical cohort archives (or samples)
-├── Graph/
+├── Graphs/
 │   ├── Q1_loan_payback.png                    # Payback histogram & sensitivity heatmap
 │   ├── Q2_adjusted_premium.png                # Adjusted 4-year earnings premium (95% CI)
 │   ├── Q3_cohort_trends.png                   # Historical DTI, real earnings & 3-year forecast
 │   └── Q4_model_performance.png               # Actual vs. predicted earnings, ROC & PR curves
 └── Report/
-    ├── Final_Report.docx                      # Final IMRAD report (Word format)
-    └── Final_Report.pdf                       # Final IMRAD report (PDF format)
+    ├── Final_Report.docx                      # Final report (Word format)
+    └── Final_Report.pdf                       # Final report (PDF format)
 ```
 
 > **Note on Data Files:** Full College Scorecard CSV archives may exceed GitHub's single-file size limit. Where applicable, `Data/` contains truncated sample files for reference; the complete datasets can be downloaded directly from the [U.S. Department of Education College Scorecard portal](https://collegescorecard.ed.gov/data/).
@@ -71,13 +71,13 @@ Evaluating the financial return on investment (ROI) of a U.S. Bachelor's degree 
 
 ## Key Results
 
-- **Q1 — Loan Payback Timeline:** Across **21,363** usable Bachelor's programs, median student loan debt is **$23,000** and median Year-1 earnings are **$45,736** (median Debt-to-Salary ratio of **0.48**). Under baseline repayment (5.5% interest, 10% salary share), median payoff takes **5.73 years**, with only **0.02%** of programs failing to amortize. Payment share outweighs interest rate: allocating **15%** of salary cuts median payoff to **3.42–3.85 years**, while dropping to **5%** stretches payoff to **11.50–14.13 years**.
-- **Q2 — Private vs. Public Earnings Premium:** After controlling for net tuition cost, debt, and state, private nonprofit universities do **not** produce a statistically significant 4-year earnings premium over public universities:
+- **Q1: Loan Payback Timeline:** Across **21,363** usable Bachelor's programs, median student loan debt is **$23,000** and median Year-1 earnings are **$45,736** (median Debt-to-Salary ratio of **0.48**). Under baseline repayment (5.5% interest, 10% salary share), median payoff takes **5.73 years**, with only **0.02%** of programs failing to amortize. Payment share outweighs interest rate: allocating **15%** of salary cuts median payoff to **3.42–3.85 years**, while dropping to **5%** stretches payoff to **11.50–14.13 years**.
+- **Q2: Private vs. Public Earnings Premium:** After controlling for net tuition cost, debt, and state, private nonprofit universities do **not** produce a statistically significant 4-year earnings premium over public universities:
   - **STEM ($n = 4,224$):** $-\$1,140$ difference ($p = 0.534$, not significant).
   - **Business ($n = 3,221$):** $-\$3,724$ difference ($p = 0.001$, Holm-adjusted $p = 0.002$ — statistically significant public advantage).
   - **Humanities ($n = 2,675$):** $+\$1,586$ difference ($p = 0.080$, Holm-adjusted $p = 0.160$, not significant).
-- **Q3 — Cohort Trends & Forecast:** Across the **3 comparable cohorts (2019, 2020, 2022)** from the historical archives, median Debt-to-Salary declined from **0.65** to **0.51**, real Year-1 earnings increased from **$45,862** to **$47,064** (2024 USD), and median payback dropped from **8.30** to **6.17 years**. A log-linear fit ($R^2 = 0.986$, $\approx -9.6\%$/year) projects exploratory median payback timelines of **5.62 years (2023)**, **5.08 years (2024)**, and **4.59 years (2025)**.
-- **Q4 — Earnings & Risk Prediction:** Under 5-fold university-grouped cross-validation using strictly pre-graduation features, 4-year earnings regression achieves **RMSE = $15,874**, **MAE = $11,582**, and **$R^2 = 0.422$**, while High Debt-to-Income Risk classification achieves **ROC-AUC = 0.915** and **PR-AUC = 0.372**.
+- **Q3: Cohort Trends & Forecast:** Across the **3 comparable cohorts (2019, 2020, 2022)** from the historical archives, median Debt-to-Salary declined from **0.65** to **0.51**, real Year-1 earnings increased from **$45,862** to **$47,064** (2024 USD), and median payback dropped from **8.30** to **6.17 years**. A log-linear fit ($R^2 = 0.986$, $\approx -9.6\%$/year) projects exploratory median payback timelines of **5.62 years (2023)**, **5.08 years (2024)**, and **4.59 years (2025)**.
+- **Q4: Earnings & Risk Prediction:** Under 5-fold university-grouped cross-validation using strictly pre-graduation features, 4-year earnings regression achieves **RMSE = $15,874**, **MAE = $11,582**, and **$R^2 = 0.422$**, while High Debt-to-Income Risk classification achieves **ROC-AUC = 0.915** and **PR-AUC = 0.372**.
 
 ---
 
