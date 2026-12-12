@@ -1,0 +1,501 @@
+UNITID,INSTNM,CONTROL,CIPCODE,CIPDESC,CREDDESC,debt_median,earnings_1yr,earnings_4yr,STABBR,admission_rate,NPT4_PUB,NPT4_PRIV,tuition_in_state,control_group,state,cip_major,major_group,net_price
+100654.0,Alabama A & M University,Public,109,Animal Sciences.,Bachelor's Degree,26000.0,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,1,Other,18255.0
+100654.0,Alabama A & M University,Public,110,Food Science and Technology.,Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,1,Other,18255.0
+100654.0,Alabama A & M University,Public,199,"Agricultural/Animal/Plant/Veterinary Science and Related Fields, Other.",Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,1,Other,18255.0
+100654.0,Alabama A & M University,Public,305,Forestry.,Bachelor's Degree,,,64749.0,AL,0.57950952747158,18255.0,,10558.0,Public,AL,3,Other,18255.0
+100654.0,Alabama A & M University,Public,403,"City/Urban, Community, and Regional Planning.",Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,4,Other,18255.0
+100654.0,Alabama A & M University,Public,1002,Audiovisual Communications Technologies/Technicians.,Bachelor's Degree,28500.0,,42272.0,AL,0.57950952747158,18255.0,,10558.0,Public,AL,10,Other,18255.0
+100654.0,Alabama A & M University,Public,1101,"Computer and Information Sciences, General.",Bachelor's Degree,19584.0,72242.0,88490.0,AL,0.57950952747158,18255.0,,10558.0,Public,AL,11,STEM,18255.0
+100654.0,Alabama A & M University,Public,1310,Special Education and Teaching.,Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,13,Other,18255.0
+100654.0,Alabama A & M University,Public,1312,"Teacher Education and Professional Development, Specific Levels and Methods.",Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,13,Other,18255.0
+100654.0,Alabama A & M University,Public,1313,"Teacher Education and Professional Development, Specific Subject Areas.",Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,13,Other,18255.0
+100654.0,Alabama A & M University,Public,1408,Civil Engineering.,Bachelor's Degree,29516.0,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,14,STEM,18255.0
+100654.0,Alabama A & M University,Public,1410,"Electrical, Electronics, and Communications Engineering.",Bachelor's Degree,27000.0,79714.0,98045.0,AL,0.57950952747158,18255.0,,10558.0,Public,AL,14,STEM,18255.0
+100654.0,Alabama A & M University,Public,1419,Mechanical Engineering.,Bachelor's Degree,26205.0,80590.0,87291.0,AL,0.57950952747158,18255.0,,10558.0,Public,AL,14,STEM,18255.0
+100654.0,Alabama A & M University,Public,1510,Construction Engineering Technology/Technician.,Bachelor's Degree,30250.0,69106.0,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,15,STEM,18255.0
+100654.0,Alabama A & M University,Public,1901,"Family and Consumer Sciences/Human Sciences, General.",Bachelor's Degree,,,44814.0,AL,0.57950952747158,18255.0,,10558.0,Public,AL,19,Other,18255.0
+100654.0,Alabama A & M University,Public,2301,"English Language and Literature, General.",Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,23,Humanities,18255.0
+100654.0,Alabama A & M University,Public,2401,"Liberal Arts and Sciences, General Studies and Humanities.",Bachelor's Degree,30750.0,,43770.0,AL,0.57950952747158,18255.0,,10558.0,Public,AL,24,Humanities,18255.0
+100654.0,Alabama A & M University,Public,2601,"Biology, General.",Bachelor's Degree,26931.0,36557.0,44145.0,AL,0.57950952747158,18255.0,,10558.0,Public,AL,26,STEM,18255.0
+100654.0,Alabama A & M University,Public,2612,Biotechnology.,Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,26,STEM,18255.0
+100654.0,Alabama A & M University,Public,2701,Mathematics.,Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,27,STEM,18255.0
+100654.0,Alabama A & M University,Public,3105,"Sports, Kinesiology, and Physical Education/Fitness.",Bachelor's Degree,24187.0,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,31,Other,18255.0
+100654.0,Alabama A & M University,Public,4005,Chemistry.,Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,40,STEM,18255.0
+100654.0,Alabama A & M University,Public,4008,Physics.,Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,40,STEM,18255.0
+100654.0,Alabama A & M University,Public,4201,"Psychology, General.",Bachelor's Degree,26971.0,29871.0,42127.0,AL,0.57950952747158,18255.0,,10558.0,Public,AL,42,Other,18255.0
+100654.0,Alabama A & M University,Public,4301,Criminal Justice and Corrections.,Bachelor's Degree,28500.0,34497.0,48912.0,AL,0.57950952747158,18255.0,,10558.0,Public,AL,43,Other,18255.0
+100654.0,Alabama A & M University,Public,4407,Social Work.,Bachelor's Degree,30750.0,,47121.0,AL,0.57950952747158,18255.0,,10558.0,Public,AL,44,Other,18255.0
+100654.0,Alabama A & M University,Public,4510,Political Science and Government.,Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,45,Other,18255.0
+100654.0,Alabama A & M University,Public,4511,Sociology.,Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,45,Other,18255.0
+100654.0,Alabama A & M University,Public,5007,Fine and Studio Arts.,Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,50,Humanities,18255.0
+100654.0,Alabama A & M University,Public,5009,Music.,Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,50,Humanities,18255.0
+100654.0,Alabama A & M University,Public,5202,"Business Administration, Management and Operations.",Bachelor's Degree,31000.0,50380.0,58176.0,AL,0.57950952747158,18255.0,,10558.0,Public,AL,52,Business,18255.0
+100654.0,Alabama A & M University,Public,5203,Accounting and Related Services.,Bachelor's Degree,,,61503.0,AL,0.57950952747158,18255.0,,10558.0,Public,AL,52,Business,18255.0
+100654.0,Alabama A & M University,Public,5207,Entrepreneurial and Small Business Operations.,Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,52,Business,18255.0
+100654.0,Alabama A & M University,Public,5208,Finance and Financial Management Services.,Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,52,Business,18255.0
+100654.0,Alabama A & M University,Public,5214,Marketing.,Bachelor's Degree,,,,AL,0.57950952747158,18255.0,,10558.0,Public,AL,52,Business,18255.0
+100663.0,University of Alabama at Birmingham,Public,502,"Ethnic, Cultural Minority, Gender, and Group Studies.",Bachelor's Degree,,,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,5,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,901,Communication and Media Studies.,Bachelor's Degree,25000.0,41995.0,44461.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,9,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,1101,"Computer and Information Sciences, General.",Bachelor's Degree,19053.0,73365.0,104654.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,11,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,1312,"Teacher Education and Professional Development, Specific Levels and Methods.",Bachelor's Degree,25300.0,44573.0,49139.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,13,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,1313,"Teacher Education and Professional Development, Specific Subject Areas.",Bachelor's Degree,23750.0,34545.0,52435.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,13,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,1401,"Engineering, General.",Bachelor's Degree,,,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,14,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,1405,Biomedical/Medical Engineering.,Bachelor's Degree,18000.0,54919.0,90415.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,14,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,1408,Civil Engineering.,Bachelor's Degree,25000.0,71795.0,78054.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,14,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,1410,"Electrical, Electronics, and Communications Engineering.",Bachelor's Degree,20000.0,83188.0,90089.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,14,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,1418,Materials Engineering.,Bachelor's Degree,,,83985.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,14,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,1419,Mechanical Engineering.,Bachelor's Degree,23000.0,69521.0,89589.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,14,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,1601,"Linguistic, Comparative, and Related Language Studies and Services.",Bachelor's Degree,20064.0,,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,16,Humanities,15630.0
+100663.0,University of Alabama at Birmingham,Public,2301,"English Language and Literature, General.",Bachelor's Degree,25000.0,36249.0,48706.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,23,Humanities,15630.0
+100663.0,University of Alabama at Birmingham,Public,2313,Rhetoric and Composition/Writing Studies.,Bachelor's Degree,,,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,23,Humanities,15630.0
+100663.0,University of Alabama at Birmingham,Public,2401,"Liberal Arts and Sciences, General Studies and Humanities.",Bachelor's Degree,25767.0,45034.0,45714.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,24,Humanities,15630.0
+100663.0,University of Alabama at Birmingham,Public,2601,"Biology, General.",Bachelor's Degree,22250.0,29664.0,55174.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,26,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,2605,Microbiological Sciences and Immunology.,Bachelor's Degree,,,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,26,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,2608,Genetics.,Bachelor's Degree,,,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,26,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,2609,"Physiology, Pathology and Related Sciences.",Bachelor's Degree,,,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,26,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,2611,"Biomathematics, Bioinformatics, and Computational Biology.",Bachelor's Degree,,,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,26,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,2615,Neurobiology and Neurosciences.,Bachelor's Degree,20375.0,24364.0,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,26,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,2701,Mathematics.,Bachelor's Degree,,46147.0,57453.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,27,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,3019,Nutrition Sciences.,Bachelor's Degree,,,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,30,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,3801,Philosophy.,Bachelor's Degree,,,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,38,Humanities,15630.0
+100663.0,University of Alabama at Birmingham,Public,4005,Chemistry.,Bachelor's Degree,25000.0,41212.0,60318.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,40,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,4008,Physics.,Bachelor's Degree,,,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,40,STEM,15630.0
+100663.0,University of Alabama at Birmingham,Public,4201,"Psychology, General.",Bachelor's Degree,23250.0,33394.0,46369.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,42,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,4301,Criminal Justice and Corrections.,Bachelor's Degree,24000.0,39746.0,51643.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,43,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,4304,Security Science and Technology.,Bachelor's Degree,26000.0,57236.0,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,43,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,4407,Social Work.,Bachelor's Degree,24000.0,35607.0,47791.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,44,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,4502,Anthropology.,Bachelor's Degree,,,31991.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,45,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,4510,Political Science and Government.,Bachelor's Degree,23250.0,32707.0,44493.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,45,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,4511,Sociology.,Bachelor's Degree,24235.0,,40148.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,45,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,4599,"Social Sciences, Other.",Bachelor's Degree,,,47004.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,45,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,5005,Drama/Theatre Arts and Stagecraft.,Bachelor's Degree,22000.0,32220.0,37173.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,50,Humanities,15630.0
+100663.0,University of Alabama at Birmingham,Public,5007,Fine and Studio Arts.,Bachelor's Degree,25000.0,32670.0,43138.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,50,Humanities,15630.0
+100663.0,University of Alabama at Birmingham,Public,5009,Music.,Bachelor's Degree,,,41768.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,50,Humanities,15630.0
+100663.0,University of Alabama at Birmingham,Public,5100,"Health Services/Allied Health/Health Sciences, General.",Bachelor's Degree,39037.0,,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,51,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,5107,Health and Medical Administrative Services.,Bachelor's Degree,25000.0,43871.0,53021.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,51,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,5122,Public Health.,Bachelor's Degree,25000.0,37599.0,44398.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,51,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,5138,"Registered Nursing, Nursing Administration, Nursing Research and Clinical Nursing.",Bachelor's Degree,23166.0,75245.0,78224.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,51,Other,15630.0
+100663.0,University of Alabama at Birmingham,Public,5202,"Business Administration, Management and Operations.",Bachelor's Degree,23750.0,51531.0,63036.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,52,Business,15630.0
+100663.0,University of Alabama at Birmingham,Public,5203,Accounting and Related Services.,Bachelor's Degree,29500.0,57011.0,69201.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,52,Business,15630.0
+100663.0,University of Alabama at Birmingham,Public,5206,Business/Managerial Economics.,Bachelor's Degree,,,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,52,Business,15630.0
+100663.0,University of Alabama at Birmingham,Public,5207,Entrepreneurial and Small Business Operations.,Bachelor's Degree,,,,AL,0.88179980666139,15630.0,,9812.0,Public,AL,52,Business,15630.0
+100663.0,University of Alabama at Birmingham,Public,5208,Finance and Financial Management Services.,Bachelor's Degree,22500.0,51715.0,66980.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,52,Business,15630.0
+100663.0,University of Alabama at Birmingham,Public,5210,Human Resources Management and Services.,Bachelor's Degree,37957.0,51670.0,61781.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,52,Business,15630.0
+100663.0,University of Alabama at Birmingham,Public,5212,Management Information Systems and Services.,Bachelor's Degree,25140.0,55566.0,79843.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,52,Business,15630.0
+100663.0,University of Alabama at Birmingham,Public,5214,Marketing.,Bachelor's Degree,22250.0,45154.0,56591.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,52,Business,15630.0
+100663.0,University of Alabama at Birmingham,Public,5218,"General Sales, Merchandising and Related Marketing Operations.",Bachelor's Degree,23250.0,57174.0,76648.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,52,Business,15630.0
+100663.0,University of Alabama at Birmingham,Public,5401,History.,Bachelor's Degree,23625.0,31119.0,48565.0,AL,0.88179980666139,15630.0,,9812.0,Public,AL,54,Humanities,15630.0
+100690.0,Amridge University,"Private, nonprofit",1101,"Computer and Information Sciences, General.",Bachelor's Degree,,,,AL,,,,,Private nonprofit,AL,11,STEM,
+100690.0,Amridge University,"Private, nonprofit",1907,"Human Development, Family Studies, and Related Services.",Bachelor's Degree,,,,AL,,,,,Private nonprofit,AL,19,Other,
+100690.0,Amridge University,"Private, nonprofit",2401,"Liberal Arts and Sciences, General Studies and Humanities.",Bachelor's Degree,,,,AL,,,,,Private nonprofit,AL,24,Humanities,
+100690.0,Amridge University,"Private, nonprofit",3902,Bible/Biblical Studies.,Bachelor's Degree,,,,AL,,,,,Private nonprofit,AL,39,Humanities,
+100690.0,Amridge University,"Private, nonprofit",3907,Pastoral Counseling and Specialized Ministries.,Bachelor's Degree,,,,AL,,,,,Private nonprofit,AL,39,Humanities,
+100690.0,Amridge University,"Private, nonprofit",4301,Criminal Justice and Corrections.,Bachelor's Degree,,,,AL,,,,,Private nonprofit,AL,43,Other,
+100690.0,Amridge University,"Private, nonprofit",5202,"Business Administration, Management and Operations.",Bachelor's Degree,54417.0,,,AL,,,,,Private nonprofit,AL,52,Business,
+100690.0,Amridge University,"Private, nonprofit",5205,Business/Corporate Communications.,Bachelor's Degree,,,,AL,,,,,Private nonprofit,AL,52,Business,
+100690.0,Amridge University,"Private, nonprofit",5210,Human Resources Management and Services.,Bachelor's Degree,,,,AL,,,,,Private nonprofit,AL,52,Business,
+100690.0,Amridge University,"Private, nonprofit",5212,Management Information Systems and Services.,Bachelor's Degree,,,,AL,,,,,Private nonprofit,AL,52,Business,
+100706.0,University of Alabama in Huntsville,Public,901,Communication and Media Studies.,Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,9,Other,22758.0
+100706.0,University of Alabama in Huntsville,Public,1101,"Computer and Information Sciences, General.",Bachelor's Degree,20456.0,81587.0,95076.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,11,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,1107,Computer Science.,Bachelor's Degree,23250.0,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,11,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,1110,Computer/Information Technology Administration and Management.,Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,11,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,1310,Special Education and Teaching.,Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,13,Other,22758.0
+100706.0,University of Alabama in Huntsville,Public,1312,"Teacher Education and Professional Development, Specific Levels and Methods.",Bachelor's Degree,18250.0,45037.0,42922.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,13,Other,22758.0
+100706.0,University of Alabama in Huntsville,Public,1402,"Aerospace, Aeronautical, and Astronautical/Space Engineering.",Bachelor's Degree,21833.0,77505.0,87339.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,14,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,1407,Chemical Engineering.,Bachelor's Degree,26000.0,73603.0,90681.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,14,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,1408,Civil Engineering.,Bachelor's Degree,27000.0,65663.0,78858.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,14,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,1409,Computer Engineering.,Bachelor's Degree,25000.0,84415.0,105920.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,14,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,1410,"Electrical, Electronics, and Communications Engineering.",Bachelor's Degree,26000.0,83947.0,100296.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,14,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,1419,Mechanical Engineering.,Bachelor's Degree,23000.0,78557.0,95341.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,14,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,1435,Industrial Engineering.,Bachelor's Degree,20500.0,88803.0,95153.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,14,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,1499,"Engineering, Other.",Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,14,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,1500,"Engineering Technologies/Technicians, General.",Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,15,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,1601,"Linguistic, Comparative, and Related Language Studies and Services.",Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,16,Humanities,22758.0
+100706.0,University of Alabama in Huntsville,Public,1907,"Human Development, Family Studies, and Related Services.",Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,19,Other,22758.0
+100706.0,University of Alabama in Huntsville,Public,2301,"English Language and Literature, General.",Bachelor's Degree,30700.0,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,23,Humanities,22758.0
+100706.0,University of Alabama in Huntsville,Public,2313,Rhetoric and Composition/Writing Studies.,Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,23,Humanities,22758.0
+100706.0,University of Alabama in Huntsville,Public,2601,"Biology, General.",Bachelor's Degree,24834.0,40477.0,45992.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,26,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,2701,Mathematics.,Bachelor's Degree,,77532.0,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,27,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,3099,"Multi/Interdisciplinary Studies, Other.",Bachelor's Degree,30156.0,51922.0,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,30,Other,22758.0
+100706.0,University of Alabama in Huntsville,Public,3105,"Sports, Kinesiology, and Physical Education/Fitness.",Bachelor's Degree,21500.0,37558.0,49270.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,31,Other,22758.0
+100706.0,University of Alabama in Huntsville,Public,3801,Philosophy.,Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,38,Humanities,22758.0
+100706.0,University of Alabama in Huntsville,Public,4005,Chemistry.,Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,40,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,4008,Physics.,Bachelor's Degree,22677.0,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,40,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,4099,"Physical Sciences, Other.",Bachelor's Degree,23593.0,49174.0,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,40,STEM,22758.0
+100706.0,University of Alabama in Huntsville,Public,4201,"Psychology, General.",Bachelor's Degree,20770.0,26417.0,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,42,Other,22758.0
+100706.0,University of Alabama in Huntsville,Public,4510,Political Science and Government.,Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,45,Other,22758.0
+100706.0,University of Alabama in Huntsville,Public,4511,Sociology.,Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,45,Other,22758.0
+100706.0,University of Alabama in Huntsville,Public,5005,Drama/Theatre Arts and Stagecraft.,Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,50,Humanities,22758.0
+100706.0,University of Alabama in Huntsville,Public,5007,Fine and Studio Arts.,Bachelor's Degree,24000.0,27595.0,43321.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,50,Humanities,22758.0
+100706.0,University of Alabama in Huntsville,Public,5009,Music.,Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,50,Humanities,22758.0
+100706.0,University of Alabama in Huntsville,Public,5138,"Registered Nursing, Nursing Administration, Nursing Research and Clinical Nursing.",Bachelor's Degree,27000.0,73223.0,75430.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,51,Other,22758.0
+100706.0,University of Alabama in Huntsville,Public,5201,"Business/Commerce, General.",Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,52,Business,22758.0
+100706.0,University of Alabama in Huntsville,Public,5202,"Business Administration, Management and Operations.",Bachelor's Degree,23438.0,53331.0,62872.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,52,Business,22758.0
+100706.0,University of Alabama in Huntsville,Public,5203,Accounting and Related Services.,Bachelor's Degree,23250.0,58830.0,71245.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,52,Business,22758.0
+100706.0,University of Alabama in Huntsville,Public,5206,Business/Managerial Economics.,Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,52,Business,22758.0
+100706.0,University of Alabama in Huntsville,Public,5208,Finance and Financial Management Services.,Bachelor's Degree,26900.0,48355.0,89472.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,52,Business,22758.0
+100706.0,University of Alabama in Huntsville,Public,5212,Management Information Systems and Services.,Bachelor's Degree,22125.0,58857.0,78319.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,52,Business,22758.0
+100706.0,University of Alabama in Huntsville,Public,5213,Management Sciences and Quantitative Methods.,Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,52,Business,22758.0
+100706.0,University of Alabama in Huntsville,Public,5214,Marketing.,Bachelor's Degree,18094.0,47453.0,58015.0,AL,0.68571428571428,22758.0,,12458.0,Public,AL,52,Business,22758.0
+100706.0,University of Alabama in Huntsville,Public,5401,History.,Bachelor's Degree,,,,AL,0.68571428571428,22758.0,,12458.0,Public,AL,54,Humanities,22758.0
+100724.0,Alabama State University,Public,901,Communication and Media Studies.,Bachelor's Degree,25000.0,33918.0,38566.0,AL,0.975515285655,9775.0,,11248.0,Public,AL,9,Other,9775.0
+100724.0,Alabama State University,Public,1104,Information Science/Studies.,Bachelor's Degree,26750.0,36938.0,53416.0,AL,0.975515285655,9775.0,,11248.0,Public,AL,11,STEM,9775.0
+100724.0,Alabama State University,Public,1107,Computer Science.,Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,11,STEM,9775.0
+100724.0,Alabama State University,Public,1310,Special Education and Teaching.,Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,13,Other,9775.0
+100724.0,Alabama State University,Public,1312,"Teacher Education and Professional Development, Specific Levels and Methods.",Bachelor's Degree,30500.0,49960.0,51014.0,AL,0.975515285655,9775.0,,11248.0,Public,AL,13,Other,9775.0
+100724.0,Alabama State University,Public,1313,"Teacher Education and Professional Development, Specific Subject Areas.",Bachelor's Degree,,,46629.0,AL,0.975515285655,9775.0,,11248.0,Public,AL,13,Other,9775.0
+100724.0,Alabama State University,Public,1405,Biomedical/Medical Engineering.,Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,14,STEM,9775.0
+100724.0,Alabama State University,Public,2301,"English Language and Literature, General.",Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,23,Humanities,9775.0
+100724.0,Alabama State University,Public,2601,"Biology, General.",Bachelor's Degree,31000.0,33705.0,46370.0,AL,0.975515285655,9775.0,,11248.0,Public,AL,26,STEM,9775.0
+100724.0,Alabama State University,Public,2613,"Ecology, Evolution, Systematics, and Population Biology.",Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,26,STEM,9775.0
+100724.0,Alabama State University,Public,2701,Mathematics.,Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,27,STEM,9775.0
+100724.0,Alabama State University,Public,3099,"Multi/Interdisciplinary Studies, Other.",Bachelor's Degree,27841.0,30932.0,37576.0,AL,0.975515285655,9775.0,,11248.0,Public,AL,30,Other,9775.0
+100724.0,Alabama State University,Public,3103,"Parks, Recreation, and Leisure Facilities Management.",Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,31,Other,9775.0
+100724.0,Alabama State University,Public,4005,Chemistry.,Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,40,STEM,9775.0
+100724.0,Alabama State University,Public,4201,"Psychology, General.",Bachelor's Degree,25000.0,36692.0,41766.0,AL,0.975515285655,9775.0,,11248.0,Public,AL,42,Other,9775.0
+100724.0,Alabama State University,Public,4301,Criminal Justice and Corrections.,Bachelor's Degree,30120.0,39400.0,45173.0,AL,0.975515285655,9775.0,,11248.0,Public,AL,43,Other,9775.0
+100724.0,Alabama State University,Public,4304,Security Science and Technology.,Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,43,Other,9775.0
+100724.0,Alabama State University,Public,4407,Social Work.,Bachelor's Degree,27750.0,35957.0,43661.0,AL,0.975515285655,9775.0,,11248.0,Public,AL,44,Other,9775.0
+100724.0,Alabama State University,Public,4510,Political Science and Government.,Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,45,Other,9775.0
+100724.0,Alabama State University,Public,5003,Dance.,Bachelor's Degree,25000.0,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,50,Humanities,9775.0
+100724.0,Alabama State University,Public,5005,Drama/Theatre Arts and Stagecraft.,Bachelor's Degree,,,29142.0,AL,0.975515285655,9775.0,,11248.0,Public,AL,50,Humanities,9775.0
+100724.0,Alabama State University,Public,5007,Fine and Studio Arts.,Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,50,Humanities,9775.0
+100724.0,Alabama State University,Public,5009,Music.,Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,50,Humanities,9775.0
+100724.0,Alabama State University,Public,5107,Health and Medical Administrative Services.,Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,51,Other,9775.0
+100724.0,Alabama State University,Public,5123,Rehabilitation and Therapeutic Professions.,Bachelor's Degree,27132.0,27747.0,40152.0,AL,0.975515285655,9775.0,,11248.0,Public,AL,51,Other,9775.0
+100724.0,Alabama State University,Public,5202,"Business Administration, Management and Operations.",Bachelor's Degree,29500.0,35284.0,46126.0,AL,0.975515285655,9775.0,,11248.0,Public,AL,52,Business,9775.0
+100724.0,Alabama State University,Public,5203,Accounting and Related Services.,Bachelor's Degree,,32310.0,63070.0,AL,0.975515285655,9775.0,,11248.0,Public,AL,52,Business,9775.0
+100724.0,Alabama State University,Public,5208,Finance and Financial Management Services.,Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,52,Business,9775.0
+100724.0,Alabama State University,Public,5214,Marketing.,Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,52,Business,9775.0
+100724.0,Alabama State University,Public,5401,History.,Bachelor's Degree,,,,AL,0.975515285655,9775.0,,11248.0,Public,AL,54,Humanities,9775.0
+100751.0,The University of Alabama,Public,301,Natural Resources Conservation and Research.,Bachelor's Degree,21983.0,35325.0,52619.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,3,Other,20202.0
+100751.0,The University of Alabama,Public,403,"City/Urban, Community, and Regional Planning.",Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,4,Other,20202.0
+100751.0,The University of Alabama,Public,501,Area Studies.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,5,Other,20202.0
+100751.0,The University of Alabama,Public,502,"Ethnic, Cultural Minority, Gender, and Group Studies.",Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,5,Other,20202.0
+100751.0,The University of Alabama,Public,901,Communication and Media Studies.,Bachelor's Degree,20500.0,49758.0,61548.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,9,Other,20202.0
+100751.0,The University of Alabama,Public,904,Journalism.,Bachelor's Degree,24576.0,43149.0,55043.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,9,Other,20202.0
+100751.0,The University of Alabama,Public,907,"Radio, Television, and Digital Communication.",Bachelor's Degree,23250.0,36978.0,55894.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,9,Other,20202.0
+100751.0,The University of Alabama,Public,909,"Public Relations, Advertising, and Applied Communication.",Bachelor's Degree,23250.0,46569.0,68227.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,9,Other,20202.0
+100751.0,The University of Alabama,Public,1101,"Computer and Information Sciences, General.",Bachelor's Degree,19765.0,84817.0,115980.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,11,STEM,20202.0
+100751.0,The University of Alabama,Public,1110,Computer/Information Technology Administration and Management.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,11,STEM,20202.0
+100751.0,The University of Alabama,Public,1306,"Educational Assessment, Evaluation, and Research.",Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,13,Other,20202.0
+100751.0,The University of Alabama,Public,1310,Special Education and Teaching.,Bachelor's Degree,21250.0,44987.0,50763.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,13,Other,20202.0
+100751.0,The University of Alabama,Public,1312,"Teacher Education and Professional Development, Specific Levels and Methods.",Bachelor's Degree,22500.0,45632.0,49007.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,13,Other,20202.0
+100751.0,The University of Alabama,Public,1313,"Teacher Education and Professional Development, Specific Subject Areas.",Bachelor's Degree,27000.0,34945.0,53940.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,13,Other,20202.0
+100751.0,The University of Alabama,Public,1402,"Aerospace, Aeronautical, and Astronautical/Space Engineering.",Bachelor's Degree,22725.0,79759.0,91999.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,14,STEM,20202.0
+100751.0,The University of Alabama,Public,1404,Architectural Engineering.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,14,STEM,20202.0
+100751.0,The University of Alabama,Public,1407,Chemical Engineering.,Bachelor's Degree,20500.0,81197.0,100857.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,14,STEM,20202.0
+100751.0,The University of Alabama,Public,1408,Civil Engineering.,Bachelor's Degree,23369.0,74598.0,87685.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,14,STEM,20202.0
+100751.0,The University of Alabama,Public,1409,Computer Engineering.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,14,STEM,20202.0
+100751.0,The University of Alabama,Public,1410,"Electrical, Electronics, and Communications Engineering.",Bachelor's Degree,22544.0,84501.0,98943.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,14,STEM,20202.0
+100751.0,The University of Alabama,Public,1414,Environmental/Environmental Health Engineering.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,14,STEM,20202.0
+100751.0,The University of Alabama,Public,1419,Mechanical Engineering.,Bachelor's Degree,23500.0,81064.0,95079.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,14,STEM,20202.0
+100751.0,The University of Alabama,Public,1420,Metallurgical Engineering.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,14,STEM,20202.0
+100751.0,The University of Alabama,Public,1421,Mining and Mineral Engineering.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,14,STEM,20202.0
+100751.0,The University of Alabama,Public,1425,Petroleum Engineering.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,14,STEM,20202.0
+100751.0,The University of Alabama,Public,1433,Construction Engineering.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,14,STEM,20202.0
+100751.0,The University of Alabama,Public,1435,Industrial Engineering.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,14,STEM,20202.0
+100751.0,The University of Alabama,Public,1436,Manufacturing Engineering.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,14,STEM,20202.0
+100751.0,The University of Alabama,Public,1601,"Linguistic, Comparative, and Related Language Studies and Services.",Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,16,Humanities,20202.0
+100751.0,The University of Alabama,Public,1604,"Slavic, Baltic and Albanian Languages, Literatures, and Linguistics.",Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,16,Humanities,20202.0
+100751.0,The University of Alabama,Public,1605,"Germanic Languages, Literatures, and Linguistics.",Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,16,Humanities,20202.0
+100751.0,The University of Alabama,Public,1609,"Romance Languages, Literatures, and Linguistics.",Bachelor's Degree,22500.0,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,16,Humanities,20202.0
+100751.0,The University of Alabama,Public,1612,"Classics and Classical Languages, Literatures, and Linguistics.",Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,16,Humanities,20202.0
+100751.0,The University of Alabama,Public,1901,"Family and Consumer Sciences/Human Sciences, General.",Bachelor's Degree,26675.0,43931.0,57205.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,19,Other,20202.0
+100751.0,The University of Alabama,Public,1904,Family and Consumer Economics and Related Studies.,Bachelor's Degree,19769.0,52834.0,65674.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,19,Other,20202.0
+100751.0,The University of Alabama,Public,1905,"Foods, Nutrition, and Related Services.",Bachelor's Degree,27000.0,40593.0,57002.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,19,Other,20202.0
+100751.0,The University of Alabama,Public,1907,"Human Development, Family Studies, and Related Services.",Bachelor's Degree,26000.0,41257.0,45751.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,19,Other,20202.0
+100751.0,The University of Alabama,Public,1909,Apparel and Textiles.,Bachelor's Degree,23250.0,54061.0,54254.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,19,Other,20202.0
+100751.0,The University of Alabama,Public,1999,"Family and Consumer Sciences/Human Sciences, Other.",Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,19,Other,20202.0
+100751.0,The University of Alabama,Public,2301,"English Language and Literature, General.",Bachelor's Degree,21900.0,35138.0,44278.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,23,Humanities,20202.0
+100751.0,The University of Alabama,Public,2313,Rhetoric and Composition/Writing Studies.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,23,Humanities,20202.0
+100751.0,The University of Alabama,Public,2401,"Liberal Arts and Sciences, General Studies and Humanities.",Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,24,Humanities,20202.0
+100751.0,The University of Alabama,Public,2601,"Biology, General.",Bachelor's Degree,24250.0,38330.0,59637.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,26,STEM,20202.0
+100751.0,The University of Alabama,Public,2605,Microbiological Sciences and Immunology.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,26,STEM,20202.0
+100751.0,The University of Alabama,Public,2613,"Ecology, Evolution, Systematics, and Population Biology.",Bachelor's Degree,,30488.0,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,26,STEM,20202.0
+100751.0,The University of Alabama,Public,2615,Neurobiology and Neurosciences.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,26,STEM,20202.0
+100751.0,The University of Alabama,Public,2701,Mathematics.,Bachelor's Degree,21100.0,54703.0,77899.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,27,STEM,20202.0
+100751.0,The University of Alabama,Public,2703,Applied Mathematics.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,27,STEM,20202.0
+100751.0,The University of Alabama,Public,2705,Statistics.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,27,STEM,20202.0
+100751.0,The University of Alabama,Public,3000,"Multi-/Interdisciplinary Studies, General.",Bachelor's Degree,24868.0,52329.0,56945.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,30,Other,20202.0
+100751.0,The University of Alabama,Public,3001,Biological and Physical Sciences.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,30,Other,20202.0
+100751.0,The University of Alabama,Public,3044,Geography and Environmental Studies.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,30,Other,20202.0
+100751.0,The University of Alabama,Public,3070,Data Science.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,30,Other,20202.0
+100751.0,The University of Alabama,Public,3105,"Sports, Kinesiology, and Physical Education/Fitness.",Bachelor's Degree,22500.0,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,31,Other,20202.0
+100751.0,The University of Alabama,Public,3801,Philosophy.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,38,Humanities,20202.0
+100751.0,The University of Alabama,Public,3802,Religion/Religious Studies.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,38,Humanities,20202.0
+100751.0,The University of Alabama,Public,4005,Chemistry.,Bachelor's Degree,26980.0,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,40,STEM,20202.0
+100751.0,The University of Alabama,Public,4006,Geological and Earth Sciences/Geosciences.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,40,STEM,20202.0
+100751.0,The University of Alabama,Public,4008,Physics.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,40,STEM,20202.0
+100751.0,The University of Alabama,Public,4201,"Psychology, General.",Bachelor's Degree,22250.0,33573.0,49900.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,42,Other,20202.0
+100751.0,The University of Alabama,Public,4301,Criminal Justice and Corrections.,Bachelor's Degree,,40453.0,57796.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,43,Other,20202.0
+100751.0,The University of Alabama,Public,4407,Social Work.,Bachelor's Degree,24250.0,35828.0,49561.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,44,Other,20202.0
+100751.0,The University of Alabama,Public,4502,Anthropology.,Bachelor's Degree,19125.0,,35701.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,45,Other,20202.0
+100751.0,The University of Alabama,Public,4504,Criminology.,Bachelor's Degree,24125.0,40079.0,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,45,Other,20202.0
+100751.0,The University of Alabama,Public,4506,Economics.,Bachelor's Degree,22750.0,64124.0,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,45,Other,20202.0
+100751.0,The University of Alabama,Public,4507,Geography and Cartography.,Bachelor's Degree,,,49269.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,45,Other,20202.0
+100751.0,The University of Alabama,Public,4509,International Relations and National Security Studies.,Bachelor's Degree,26000.0,44620.0,55419.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,45,Other,20202.0
+100751.0,The University of Alabama,Public,4510,Political Science and Government.,Bachelor's Degree,22375.0,43972.0,61617.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,45,Other,20202.0
+100751.0,The University of Alabama,Public,4511,Sociology.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,45,Other,20202.0
+100751.0,The University of Alabama,Public,5003,Dance.,Bachelor's Degree,26000.0,27783.0,51744.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,50,Humanities,20202.0
+100751.0,The University of Alabama,Public,5004,Design and Applied Arts.,Bachelor's Degree,25650.0,50972.0,60546.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,50,Humanities,20202.0
+100751.0,The University of Alabama,Public,5005,Drama/Theatre Arts and Stagecraft.,Bachelor's Degree,,32350.0,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,50,Humanities,20202.0
+100751.0,The University of Alabama,Public,5007,Fine and Studio Arts.,Bachelor's Degree,26169.0,31889.0,41100.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,50,Humanities,20202.0
+100751.0,The University of Alabama,Public,5009,Music.,Bachelor's Degree,19625.0,31012.0,31666.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,50,Humanities,20202.0
+100751.0,The University of Alabama,Public,5102,Communication Disorders Sciences and Services.,Bachelor's Degree,20500.0,29217.0,56071.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,51,Other,20202.0
+100751.0,The University of Alabama,Public,5107,Health and Medical Administrative Services.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,51,Other,20202.0
+100751.0,The University of Alabama,Public,5109,"Allied Health Diagnostic, Intervention, and Treatment Professions.",Bachelor's Degree,20500.0,,53616.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,51,Other,20202.0
+100751.0,The University of Alabama,Public,5110,Clinical/Medical Laboratory Science/Research and Allied Professions.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,51,Other,20202.0
+100751.0,The University of Alabama,Public,5111,Health/Medical Preparatory Programs.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,51,Other,20202.0
+100751.0,The University of Alabama,Public,5122,Public Health.,Bachelor's Degree,25000.0,38855.0,51588.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,51,Other,20202.0
+100751.0,The University of Alabama,Public,5123,Rehabilitation and Therapeutic Professions.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,51,Other,20202.0
+100751.0,The University of Alabama,Public,5131,Dietetics and Clinical Nutrition Services.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,51,Other,20202.0
+100751.0,The University of Alabama,Public,5138,"Registered Nursing, Nursing Administration, Nursing Research and Clinical Nursing.",Bachelor's Degree,23781.0,80382.0,85532.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,51,Other,20202.0
+100751.0,The University of Alabama,Public,5199,"Health Professions and Related Clinical Sciences, Other.",Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,51,Other,20202.0
+100751.0,The University of Alabama,Public,5201,"Business/Commerce, General.",Bachelor's Degree,25000.0,50440.0,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,52,Business,20202.0
+100751.0,The University of Alabama,Public,5202,"Business Administration, Management and Operations.",Bachelor's Degree,23250.0,55404.0,69715.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,52,Business,20202.0
+100751.0,The University of Alabama,Public,5203,Accounting and Related Services.,Bachelor's Degree,22685.0,65290.0,87621.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,52,Business,20202.0
+100751.0,The University of Alabama,Public,5206,Business/Managerial Economics.,Bachelor's Degree,,61322.0,86114.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,52,Business,20202.0
+100751.0,The University of Alabama,Public,5208,Finance and Financial Management Services.,Bachelor's Degree,20375.0,62101.0,85020.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,52,Business,20202.0
+100751.0,The University of Alabama,Public,5209,Hospitality Administration/Management.,Bachelor's Degree,25000.0,50760.0,53180.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,52,Business,20202.0
+100751.0,The University of Alabama,Public,5210,Human Resources Management and Services.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,52,Business,20202.0
+100751.0,The University of Alabama,Public,5212,Management Information Systems and Services.,Bachelor's Degree,23250.0,80026.0,105393.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,52,Business,20202.0
+100751.0,The University of Alabama,Public,5213,Management Sciences and Quantitative Methods.,Bachelor's Degree,23250.0,64525.0,79811.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,52,Business,20202.0
+100751.0,The University of Alabama,Public,5214,Marketing.,Bachelor's Degree,22353.0,56341.0,77451.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,52,Business,20202.0
+100751.0,The University of Alabama,Public,5215,Real Estate.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,52,Business,20202.0
+100751.0,The University of Alabama,Public,5217,Insurance.,Bachelor's Degree,,,,AL,0.76645831499251,20202.0,,12484.0,Public,AL,52,Business,20202.0
+100751.0,The University of Alabama,Public,5401,History.,Bachelor's Degree,21500.0,39677.0,50213.0,AL,0.76645831499251,20202.0,,12484.0,Public,AL,54,Humanities,20202.0
+100812.0,Athens State University,Public,1101,"Computer and Information Sciences, General.",Bachelor's Degree,20500.0,77794.0,102639.0,AL,,,,,Public,AL,11,STEM,
+100812.0,Athens State University,Public,1310,Special Education and Teaching.,Bachelor's Degree,27375.0,44119.0,47550.0,AL,,,,,Public,AL,13,Other,
+100812.0,Athens State University,Public,1312,"Teacher Education and Professional Development, Specific Levels and Methods.",Bachelor's Degree,21500.0,41681.0,44214.0,AL,,,,,Public,AL,13,Other,
+100812.0,Athens State University,Public,1313,"Teacher Education and Professional Development, Specific Subject Areas.",Bachelor's Degree,26707.0,45576.0,49331.0,AL,,,,,Public,AL,13,Other,
+100812.0,Athens State University,Public,1399,"Education, Other.",Bachelor's Degree,23751.0,,,AL,,,,,Public,AL,13,Other,
+100812.0,Athens State University,Public,2301,"English Language and Literature, General.",Bachelor's Degree,16900.0,41634.0,47773.0,AL,,,,,Public,AL,23,Humanities,
+100812.0,Athens State University,Public,2401,"Liberal Arts and Sciences, General Studies and Humanities.",Bachelor's Degree,32500.0,47678.0,55507.0,AL,,,,,Public,AL,24,Humanities,
+100812.0,Athens State University,Public,2601,"Biology, General.",Bachelor's Degree,,45833.0,56511.0,AL,,,,,Public,AL,26,STEM,
+100812.0,Athens State University,Public,2701,Mathematics.,Bachelor's Degree,,,,AL,,,,,Public,AL,27,STEM,
+100812.0,Athens State University,Public,3017,Behavioral Sciences.,Bachelor's Degree,,,,AL,,,,,Public,AL,30,Other,
+100812.0,Athens State University,Public,3105,"Sports, Kinesiology, and Physical Education/Fitness.",Bachelor's Degree,,,,AL,,,,,Public,AL,31,Other,
+100812.0,Athens State University,Public,3802,Religion/Religious Studies.,Bachelor's Degree,,,,AL,,,,,Public,AL,38,Humanities,
+100812.0,Athens State University,Public,4005,Chemistry.,Bachelor's Degree,,,,AL,,,,,Public,AL,40,STEM,
+100812.0,Athens State University,Public,4201,"Psychology, General.",Bachelor's Degree,29234.0,,34242.0,AL,,,,,Public,AL,42,Other,
+100812.0,Athens State University,Public,4301,Criminal Justice and Corrections.,Bachelor's Degree,,,47683.0,AL,,,,,Public,AL,43,Other,
+100812.0,Athens State University,Public,4303,Homeland Security.,Bachelor's Degree,,,,AL,,,,,Public,AL,43,Other,
+100812.0,Athens State University,Public,4501,"Social Sciences, General.",Bachelor's Degree,,,,AL,,,,,Public,AL,45,Other,
+100812.0,Athens State University,Public,4510,Political Science and Government.,Bachelor's Degree,,,,AL,,,,,Public,AL,45,Other,
+100812.0,Athens State University,Public,4511,Sociology.,Bachelor's Degree,,,,AL,,,,,Public,AL,45,Other,
+100812.0,Athens State University,Public,4901,Air Transportation.,Bachelor's Degree,,,,AL,,,,,Public,AL,49,Other,
+100812.0,Athens State University,Public,5005,Drama/Theatre Arts and Stagecraft.,Bachelor's Degree,,,,AL,,,,,Public,AL,50,Humanities,
+100812.0,Athens State University,Public,5007,Fine and Studio Arts.,Bachelor's Degree,,33312.0,40502.0,AL,,,,,Public,AL,50,Humanities,
+100812.0,Athens State University,Public,5010,"Arts, Entertainment, and Media Management.",Bachelor's Degree,,,,AL,,,,,Public,AL,50,Humanities,
+100812.0,Athens State University,Public,5107,Health and Medical Administrative Services.,Bachelor's Degree,,,,AL,,,,,Public,AL,51,Other,
+100812.0,Athens State University,Public,5122,Public Health.,Bachelor's Degree,,,,AL,,,,,Public,AL,51,Other,
+100812.0,Athens State University,Public,5138,"Registered Nursing, Nursing Administration, Nursing Research and Clinical Nursing.",Bachelor's Degree,,,,AL,,,,,Public,AL,51,Other,
+100812.0,Athens State University,Public,5199,"Health Professions and Related Clinical Sciences, Other.",Bachelor's Degree,,,,AL,,,,,Public,AL,51,Other,
+100812.0,Athens State University,Public,5202,"Business Administration, Management and Operations.",Bachelor's Degree,23750.0,54837.0,67349.0,AL,,,,,Public,AL,52,Business,
+100812.0,Athens State University,Public,5203,Accounting and Related Services.,Bachelor's Degree,28854.0,49058.0,63516.0,AL,,,,,Public,AL,52,Business,
+100812.0,Athens State University,Public,5210,Human Resources Management and Services.,Bachelor's Degree,23397.0,55842.0,52775.0,AL,,,,,Public,AL,52,Business,
+100812.0,Athens State University,Public,5212,Management Information Systems and Services.,Bachelor's Degree,,,,AL,,,,,Public,AL,52,Business,
+100812.0,Athens State University,Public,5214,Marketing.,Bachelor's Degree,,,,AL,,,,,Public,AL,52,Business,
+100812.0,Athens State University,Public,5299,"Business, Management, Marketing, and Related Support Services, Other.",Bachelor's Degree,,79426.0,63342.0,AL,,,,,Public,AL,52,Business,
+100812.0,Athens State University,Public,5401,History.,Bachelor's Degree,,,,AL,,,,,Public,AL,54,Humanities,
+100830.0,Auburn University at Montgomery,Public,301,Natural Resources Conservation and Research.,Bachelor's Degree,,36570.0,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,3,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,901,Communication and Media Studies.,Bachelor's Degree,31000.0,38497.0,43317.0,AL,0.91573867854491,13789.0,,10339.0,Public,AL,9,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,1101,"Computer and Information Sciences, General.",Bachelor's Degree,25093.0,,55184.0,AL,0.91573867854491,13789.0,,10339.0,Public,AL,11,STEM,13789.0
+100830.0,Auburn University at Montgomery,Public,1107,Computer Science.,Bachelor's Degree,30487.0,49345.0,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,11,STEM,13789.0
+100830.0,Auburn University at Montgomery,Public,1310,Special Education and Teaching.,Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,13,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,1312,"Teacher Education and Professional Development, Specific Levels and Methods.",Bachelor's Degree,26000.0,42728.0,48715.0,AL,0.91573867854491,13789.0,,10339.0,Public,AL,13,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,1601,"Linguistic, Comparative, and Related Language Studies and Services.",Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,16,Humanities,13789.0
+100830.0,Auburn University at Montgomery,Public,1609,"Romance Languages, Literatures, and Linguistics.",Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,16,Humanities,13789.0
+100830.0,Auburn University at Montgomery,Public,2301,"English Language and Literature, General.",Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,23,Humanities,13789.0
+100830.0,Auburn University at Montgomery,Public,2313,Rhetoric and Composition/Writing Studies.,Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,23,Humanities,13789.0
+100830.0,Auburn University at Montgomery,Public,2601,"Biology, General.",Bachelor's Degree,28250.0,33948.0,42965.0,AL,0.91573867854491,13789.0,,10339.0,Public,AL,26,STEM,13789.0
+100830.0,Auburn University at Montgomery,Public,2701,Mathematics.,Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,27,STEM,13789.0
+100830.0,Auburn University at Montgomery,Public,3000,"Multi-/Interdisciplinary Studies, General.",Bachelor's Degree,31000.0,35639.0,35798.0,AL,0.91573867854491,13789.0,,10339.0,Public,AL,30,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,3105,"Sports, Kinesiology, and Physical Education/Fitness.",Bachelor's Degree,28500.0,34430.0,51429.0,AL,0.91573867854491,13789.0,,10339.0,Public,AL,31,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,4001,"Physical Sciences, General.",Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,40,STEM,13789.0
+100830.0,Auburn University at Montgomery,Public,4005,Chemistry.,Bachelor's Degree,,35330.0,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,40,STEM,13789.0
+100830.0,Auburn University at Montgomery,Public,4201,"Psychology, General.",Bachelor's Degree,30586.0,33442.0,41393.0,AL,0.91573867854491,13789.0,,10339.0,Public,AL,42,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,4301,Criminal Justice and Corrections.,Bachelor's Degree,31000.0,35226.0,51363.0,AL,0.91573867854491,13789.0,,10339.0,Public,AL,43,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,4407,Social Work.,Bachelor's Degree,38000.0,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,44,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,4501,"Social Sciences, General.",Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,45,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,4506,Economics.,Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,45,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,4507,Geography and Cartography.,Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,45,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,4510,Political Science and Government.,Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,45,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,4511,Sociology.,Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,45,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,5007,Fine and Studio Arts.,Bachelor's Degree,29090.0,28812.0,31804.0,AL,0.91573867854491,13789.0,,10339.0,Public,AL,50,Humanities,13789.0
+100830.0,Auburn University at Montgomery,Public,5102,Communication Disorders Sciences and Services.,Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,51,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,5110,Clinical/Medical Laboratory Science/Research and Allied Professions.,Bachelor's Degree,27750.0,68822.0,63596.0,AL,0.91573867854491,13789.0,,10339.0,Public,AL,51,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,5138,"Registered Nursing, Nursing Administration, Nursing Research and Clinical Nursing.",Bachelor's Degree,28300.0,72045.0,78282.0,AL,0.91573867854491,13789.0,,10339.0,Public,AL,51,Other,13789.0
+100830.0,Auburn University at Montgomery,Public,5201,"Business/Commerce, General.",Bachelor's Degree,27818.0,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,52,Business,13789.0
+100830.0,Auburn University at Montgomery,Public,5202,"Business Administration, Management and Operations.",Bachelor's Degree,23250.0,37811.0,55567.0,AL,0.91573867854491,13789.0,,10339.0,Public,AL,52,Business,13789.0
+100830.0,Auburn University at Montgomery,Public,5203,Accounting and Related Services.,Bachelor's Degree,22250.0,47896.0,58430.0,AL,0.91573867854491,13789.0,,10339.0,Public,AL,52,Business,13789.0
+100830.0,Auburn University at Montgomery,Public,5206,Business/Managerial Economics.,Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,52,Business,13789.0
+100830.0,Auburn University at Montgomery,Public,5207,Entrepreneurial and Small Business Operations.,Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,52,Business,13789.0
+100830.0,Auburn University at Montgomery,Public,5208,Finance and Financial Management Services.,Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,52,Business,13789.0
+100830.0,Auburn University at Montgomery,Public,5210,Human Resources Management and Services.,Bachelor's Degree,,,60446.0,AL,0.91573867854491,13789.0,,10339.0,Public,AL,52,Business,13789.0
+100830.0,Auburn University at Montgomery,Public,5211,International Business.,Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,52,Business,13789.0
+100830.0,Auburn University at Montgomery,Public,5212,Management Information Systems and Services.,Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,52,Business,13789.0
+100830.0,Auburn University at Montgomery,Public,5214,Marketing.,Bachelor's Degree,,47215.0,51899.0,AL,0.91573867854491,13789.0,,10339.0,Public,AL,52,Business,13789.0
+100830.0,Auburn University at Montgomery,Public,5401,History.,Bachelor's Degree,,,,AL,0.91573867854491,13789.0,,10339.0,Public,AL,54,Humanities,13789.0
+100858.0,Auburn University,Public,100,"Agriculture, General.",Bachelor's Degree,16375.0,47308.0,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,1,Other,25424.0
+100858.0,Auburn University,Public,101,Agricultural Business and Management.,Bachelor's Degree,20290.0,50542.0,68658.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,1,Other,25424.0
+100858.0,Auburn University,Public,103,Agricultural Production Operations.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,1,Other,25424.0
+100858.0,Auburn University,Public,108,Agricultural Public Services.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,1,Other,25424.0
+100858.0,Auburn University,Public,109,Animal Sciences.,Bachelor's Degree,20107.0,35967.0,53117.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,1,Other,25424.0
+100858.0,Auburn University,Public,110,Food Science and Technology.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,1,Other,25424.0
+100858.0,Auburn University,Public,111,Plant Sciences.,Bachelor's Degree,18750.0,47671.0,52104.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,1,Other,25424.0
+100858.0,Auburn University,Public,301,Natural Resources Conservation and Research.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,3,Other,25424.0
+100858.0,Auburn University,Public,302,Environmental/Natural Resources Management and Policy.,Bachelor's Degree,24125.0,39729.0,40076.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,3,Other,25424.0
+100858.0,Auburn University,Public,305,Forestry.,Bachelor's Degree,26000.0,,64704.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,3,Other,25424.0
+100858.0,Auburn University,Public,306,Wildlife and Wildlands Science and Management.,Bachelor's Degree,25000.0,29215.0,54449.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,3,Other,25424.0
+100858.0,Auburn University,Public,402,Architecture.,Bachelor's Degree,29500.0,63048.0,72420.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,4,Other,25424.0
+100858.0,Auburn University,Public,404,Environmental Design.,Bachelor's Degree,21000.0,56045.0,62697.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,4,Other,25424.0
+100858.0,Auburn University,Public,405,Interior Architecture.,Bachelor's Degree,,,69657.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,4,Other,25424.0
+100858.0,Auburn University,Public,406,Landscape Architecture.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,4,Other,25424.0
+100858.0,Auburn University,Public,901,Communication and Media Studies.,Bachelor's Degree,19768.0,40672.0,56636.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,9,Other,25424.0
+100858.0,Auburn University,Public,904,Journalism.,Bachelor's Degree,20490.0,36719.0,44704.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,9,Other,25424.0
+100858.0,Auburn University,Public,909,"Public Relations, Advertising, and Applied Communication.",Bachelor's Degree,25000.0,48211.0,67413.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,9,Other,25424.0
+100858.0,Auburn University,Public,1101,"Computer and Information Sciences, General.",Bachelor's Degree,19500.0,72790.0,91087.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,11,STEM,25424.0
+100858.0,Auburn University,Public,1107,Computer Science.,Bachelor's Degree,31700.0,97822.0,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,11,STEM,25424.0
+100858.0,Auburn University,Public,1110,Computer/Information Technology Administration and Management.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,11,STEM,25424.0
+100858.0,Auburn University,Public,1310,Special Education and Teaching.,Bachelor's Degree,25000.0,41974.0,55544.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,13,Other,25424.0
+100858.0,Auburn University,Public,1312,"Teacher Education and Professional Development, Specific Levels and Methods.",Bachelor's Degree,20500.0,43240.0,49258.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,13,Other,25424.0
+100858.0,Auburn University,Public,1313,"Teacher Education and Professional Development, Specific Subject Areas.",Bachelor's Degree,25000.0,44726.0,48474.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,13,Other,25424.0
+100858.0,Auburn University,Public,1402,"Aerospace, Aeronautical, and Astronautical/Space Engineering.",Bachelor's Degree,21500.0,76711.0,102756.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,14,STEM,25424.0
+100858.0,Auburn University,Public,1404,Architectural Engineering.,Bachelor's Degree,18750.0,84099.0,97759.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,14,STEM,25424.0
+100858.0,Auburn University,Public,1407,Chemical Engineering.,Bachelor's Degree,19500.0,86441.0,106726.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,14,STEM,25424.0
+100858.0,Auburn University,Public,1408,Civil Engineering.,Bachelor's Degree,23250.0,71750.0,79778.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,14,STEM,25424.0
+100858.0,Auburn University,Public,1409,Computer Engineering.,Bachelor's Degree,23305.0,80817.0,110927.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,14,STEM,25424.0
+100858.0,Auburn University,Public,1410,"Electrical, Electronics, and Communications Engineering.",Bachelor's Degree,21000.0,81969.0,99799.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,14,STEM,25424.0
+100858.0,Auburn University,Public,1418,Materials Engineering.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,14,STEM,25424.0
+100858.0,Auburn University,Public,1419,Mechanical Engineering.,Bachelor's Degree,21000.0,74357.0,93246.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,14,STEM,25424.0
+100858.0,Auburn University,Public,1432,Polymer/Plastics Engineering.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,14,STEM,25424.0
+100858.0,Auburn University,Public,1435,Industrial Engineering.,Bachelor's Degree,19500.0,75473.0,99441.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,14,STEM,25424.0
+100858.0,Auburn University,Public,1436,Manufacturing Engineering.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,14,STEM,25424.0
+100858.0,Auburn University,Public,1445,Biological/Biosystems Engineering.,Bachelor's Degree,27000.0,67449.0,74411.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,14,STEM,25424.0
+100858.0,Auburn University,Public,1499,"Engineering, Other.",Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,14,STEM,25424.0
+100858.0,Auburn University,Public,1605,"Germanic Languages, Literatures, and Linguistics.",Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,16,Humanities,25424.0
+100858.0,Auburn University,Public,1609,"Romance Languages, Literatures, and Linguistics.",Bachelor's Degree,25625.0,,68939.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,16,Humanities,25424.0
+100858.0,Auburn University,Public,1907,"Human Development, Family Studies, and Related Services.",Bachelor's Degree,23250.0,38275.0,46242.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,19,Other,25424.0
+100858.0,Auburn University,Public,1909,Apparel and Textiles.,Bachelor's Degree,23544.0,49401.0,62807.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,19,Other,25424.0
+100858.0,Auburn University,Public,1999,"Family and Consumer Sciences/Human Sciences, Other.",Bachelor's Degree,,28701.0,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,19,Other,25424.0
+100858.0,Auburn University,Public,2200,Non-Professional Legal Studies.,Bachelor's Degree,22500.0,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,22,Other,25424.0
+100858.0,Auburn University,Public,2301,"English Language and Literature, General.",Bachelor's Degree,21997.0,38141.0,44158.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,23,Humanities,25424.0
+100858.0,Auburn University,Public,2401,"Liberal Arts and Sciences, General Studies and Humanities.",Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,24,Humanities,25424.0
+100858.0,Auburn University,Public,2601,"Biology, General.",Bachelor's Degree,22000.0,29335.0,83053.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,26,STEM,25424.0
+100858.0,Auburn University,Public,2605,Microbiological Sciences and Immunology.,Bachelor's Degree,17496.0,37292.0,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,26,STEM,25424.0
+100858.0,Auburn University,Public,2607,Zoology/Animal Biology.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,26,STEM,25424.0
+100858.0,Auburn University,Public,2608,Genetics.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,26,STEM,25424.0
+100858.0,Auburn University,Public,2609,"Physiology, Pathology and Related Sciences.",Bachelor's Degree,20500.0,34891.0,52063.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,26,STEM,25424.0
+100858.0,Auburn University,Public,2612,Biotechnology.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,26,STEM,25424.0
+100858.0,Auburn University,Public,2613,"Ecology, Evolution, Systematics, and Population Biology.",Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,26,STEM,25424.0
+100858.0,Auburn University,Public,2615,Neurobiology and Neurosciences.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,26,STEM,25424.0
+100858.0,Auburn University,Public,2701,Mathematics.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,27,STEM,25424.0
+100858.0,Auburn University,Public,2703,Applied Mathematics.,Bachelor's Degree,,69414.0,83741.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,27,STEM,25424.0
+100858.0,Auburn University,Public,3000,"Multi-/Interdisciplinary Studies, General.",Bachelor's Degree,21138.0,33541.0,55331.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,30,Other,25424.0
+100858.0,Auburn University,Public,3019,Nutrition Sciences.,Bachelor's Degree,18105.0,,56579.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,30,Other,25424.0
+100858.0,Auburn University,Public,3044,Geography and Environmental Studies.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,30,Other,25424.0
+100858.0,Auburn University,Public,3801,Philosophy.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,38,Humanities,25424.0
+100858.0,Auburn University,Public,4005,Chemistry.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,40,STEM,25424.0
+100858.0,Auburn University,Public,4006,Geological and Earth Sciences/Geosciences.,Bachelor's Degree,,,63298.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,40,STEM,25424.0
+100858.0,Auburn University,Public,4008,Physics.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,40,STEM,25424.0
+100858.0,Auburn University,Public,4201,"Psychology, General.",Bachelor's Degree,21370.0,29921.0,50633.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,42,Other,25424.0
+100858.0,Auburn University,Public,4404,Public Administration.,Bachelor's Degree,,,66141.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,44,Other,25424.0
+100858.0,Auburn University,Public,4407,Social Work.,Bachelor's Degree,25000.0,,50156.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,44,Other,25424.0
+100858.0,Auburn University,Public,4502,Anthropology.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,45,Other,25424.0
+100858.0,Auburn University,Public,4504,Criminology.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,45,Other,25424.0
+100858.0,Auburn University,Public,4506,Economics.,Bachelor's Degree,,56018.0,72617.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,45,Other,25424.0
+100858.0,Auburn University,Public,4507,Geography and Cartography.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,45,Other,25424.0
+100858.0,Auburn University,Public,4509,International Relations and National Security Studies.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,45,Other,25424.0
+100858.0,Auburn University,Public,4510,Political Science and Government.,Bachelor's Degree,19500.0,41174.0,63178.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,45,Other,25424.0
+100858.0,Auburn University,Public,4511,Sociology.,Bachelor's Degree,21500.0,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,45,Other,25424.0
+100858.0,Auburn University,Public,4901,Air Transportation.,Bachelor's Degree,19500.0,44313.0,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,49,Other,25424.0
+100858.0,Auburn University,Public,5004,Design and Applied Arts.,Bachelor's Degree,25000.0,51089.0,61609.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,50,Humanities,25424.0
+100858.0,Auburn University,Public,5005,Drama/Theatre Arts and Stagecraft.,Bachelor's Degree,,,39566.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,50,Humanities,25424.0
+100858.0,Auburn University,Public,5007,Fine and Studio Arts.,Bachelor's Degree,,26712.0,31025.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,50,Humanities,25424.0
+100858.0,Auburn University,Public,5009,Music.,Bachelor's Degree,,,49555.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,50,Humanities,25424.0
+100858.0,Auburn University,Public,5102,Communication Disorders Sciences and Services.,Bachelor's Degree,18500.0,,55508.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,51,Other,25424.0
+100858.0,Auburn University,Public,5107,Health and Medical Administrative Services.,Bachelor's Degree,24250.0,49476.0,74392.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,51,Other,25424.0
+100858.0,Auburn University,Public,5110,Clinical/Medical Laboratory Science/Research and Allied Professions.,Bachelor's Degree,,,64370.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,51,Other,25424.0
+100858.0,Auburn University,Public,5120,"Pharmacy, Pharmaceutical Sciences, and Administration.",Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,51,Other,25424.0
+100858.0,Auburn University,Public,5122,Public Health.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,51,Other,25424.0
+100858.0,Auburn University,Public,5138,"Registered Nursing, Nursing Administration, Nursing Research and Clinical Nursing.",Bachelor's Degree,20500.0,78387.0,73228.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,51,Other,25424.0
+100858.0,Auburn University,Public,5202,"Business Administration, Management and Operations.",Bachelor's Degree,20500.0,60539.0,80323.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,52,Business,25424.0
+100858.0,Auburn University,Public,5203,Accounting and Related Services.,Bachelor's Degree,19500.0,66574.0,86222.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,52,Business,25424.0
+100858.0,Auburn University,Public,5206,Business/Managerial Economics.,Bachelor's Degree,,,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,52,Business,25424.0
+100858.0,Auburn University,Public,5208,Finance and Financial Management Services.,Bachelor's Degree,19500.0,63634.0,84352.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,52,Business,25424.0
+100858.0,Auburn University,Public,5209,Hospitality Administration/Management.,Bachelor's Degree,22375.0,51912.0,63419.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,52,Business,25424.0
+100858.0,Auburn University,Public,5210,Human Resources Management and Services.,Bachelor's Degree,,,59202.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,52,Business,25424.0
+100858.0,Auburn University,Public,5211,International Business.,Bachelor's Degree,,,80076.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,52,Business,25424.0
+100858.0,Auburn University,Public,5213,Management Sciences and Quantitative Methods.,Bachelor's Degree,22798.0,71746.0,,AL,0.45924149956408,25424.0,,13318.0,Public,AL,52,Business,25424.0
+100858.0,Auburn University,Public,5214,Marketing.,Bachelor's Degree,18750.0,55301.0,74702.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,52,Business,25424.0
+100858.0,Auburn University,Public,5401,History.,Bachelor's Degree,25125.0,40091.0,46133.0,AL,0.45924149956408,25424.0,,13318.0,Public,AL,54,Humanities,25424.0
+100937.0,Birmingham-Southern College,"Private, nonprofit",301,Natural Resources Conservation and Research.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,3,Other,
+100937.0,Birmingham-Southern College,"Private, nonprofit",499,"Architecture and Related Services, Other.",Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,4,Other,
+100937.0,Birmingham-Southern College,"Private, nonprofit",501,Area Studies.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,5,Other,
+100937.0,Birmingham-Southern College,"Private, nonprofit",901,Communication and Media Studies.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,9,Other,
+100937.0,Birmingham-Southern College,"Private, nonprofit",1101,"Computer and Information Sciences, General.",Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,11,STEM,
+100937.0,Birmingham-Southern College,"Private, nonprofit",1301,"Education, General.",Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,13,Other,
+100937.0,Birmingham-Southern College,"Private, nonprofit",1312,"Teacher Education and Professional Development, Specific Levels and Methods.",Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,13,Other,
+100937.0,Birmingham-Southern College,"Private, nonprofit",1401,"Engineering, General.",Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,14,STEM,
+100937.0,Birmingham-Southern College,"Private, nonprofit",1609,"Romance Languages, Literatures, and Linguistics.",Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,16,Humanities,
+100937.0,Birmingham-Southern College,"Private, nonprofit",2301,"English Language and Literature, General.",Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,23,Humanities,
+100937.0,Birmingham-Southern College,"Private, nonprofit",2401,"Liberal Arts and Sciences, General Studies and Humanities.",Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,24,Humanities,
+100937.0,Birmingham-Southern College,"Private, nonprofit",2601,"Biology, General.",Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,26,STEM,
+100937.0,Birmingham-Southern College,"Private, nonprofit",2701,Mathematics.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,27,STEM,
+100937.0,Birmingham-Southern College,"Private, nonprofit",2703,Applied Mathematics.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,27,STEM,
+100937.0,Birmingham-Southern College,"Private, nonprofit",3099,"Multi/Interdisciplinary Studies, Other.",Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,30,Other,
+100937.0,Birmingham-Southern College,"Private, nonprofit",3801,Philosophy.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,38,Humanities,
+100937.0,Birmingham-Southern College,"Private, nonprofit",3802,Religion/Religious Studies.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,38,Humanities,
+100937.0,Birmingham-Southern College,"Private, nonprofit",4005,Chemistry.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,40,STEM,
+100937.0,Birmingham-Southern College,"Private, nonprofit",4008,Physics.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,40,STEM,
+100937.0,Birmingham-Southern College,"Private, nonprofit",4201,"Psychology, General.",Bachelor's Degree,20250.0,27063.0,44315.0,,,,,,Private nonprofit,Unknown,42,Other,
+100937.0,Birmingham-Southern College,"Private, nonprofit",4506,Economics.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,45,Other,
+100937.0,Birmingham-Southern College,"Private, nonprofit",4510,Political Science and Government.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,45,Other,
+100937.0,Birmingham-Southern College,"Private, nonprofit",4511,Sociology.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,45,Other,
+100937.0,Birmingham-Southern College,"Private, nonprofit",4599,"Social Sciences, Other.",Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,45,Other,
+100937.0,Birmingham-Southern College,"Private, nonprofit",5005,Drama/Theatre Arts and Stagecraft.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,50,Humanities,
+100937.0,Birmingham-Southern College,"Private, nonprofit",5007,Fine and Studio Arts.,Bachelor's Degree,,29176.0,,,,,,,Private nonprofit,Unknown,50,Humanities,
+100937.0,Birmingham-Southern College,"Private, nonprofit",5009,Music.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,50,Humanities,
+100937.0,Birmingham-Southern College,"Private, nonprofit",5100,"Health Services/Allied Health/Health Sciences, General.",Bachelor's Degree,21625.0,,,,,,,,Private nonprofit,Unknown,51,Other,
+100937.0,Birmingham-Southern College,"Private, nonprofit",5138,"Registered Nursing, Nursing Administration, Nursing Research and Clinical Nursing.",Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,51,Other,
+100937.0,Birmingham-Southern College,"Private, nonprofit",5202,"Business Administration, Management and Operations.",Bachelor's Degree,22500.0,55944.0,65938.0,,,,,,Private nonprofit,Unknown,52,Business,
+100937.0,Birmingham-Southern College,"Private, nonprofit",5203,Accounting and Related Services.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,52,Business,
+100937.0,Birmingham-Southern College,"Private, nonprofit",5401,History.,Bachelor's Degree,,,,,,,,,Private nonprofit,Unknown,54,Humanities,
+101116.0,South University-Montgomery,"Private, for-profit",1104,Information Science/Studies.,Bachelor's Degree,53217.0,49812.0,58915.0,AL,,,23872.0,18145.0,Private for-profit,AL,11,STEM,23872.0
+101116.0,South University-Montgomery,"Private, for-profit",4201,"Psychology, General.",Bachelor's Degree,57500.0,37532.0,39694.0,AL,,,23872.0,18145.0,Private for-profit,AL,42,Other,23872.0
+101116.0,South University-Montgomery,"Private, for-profit",4301,Criminal Justice and Corrections.,Bachelor's Degree,57500.0,37864.0,46322.0,AL,,,23872.0,18145.0,Private for-profit,AL,43,Other,23872.0
+101116.0,South University-Montgomery,"Private, for-profit",5107,Health and Medical Administrative Services.,Bachelor's Degree,57448.0,45014.0,46885.0,AL,,,23872.0,18145.0,Private for-profit,AL,51,Other,23872.0
+101116.0,South University-Montgomery,"Private, for-profit",5122,Public Health.,Bachelor's Degree,57500.0,45579.0,45993.0,AL,,,23872.0,18145.0,Private for-profit,AL,51,Other,23872.0
+101116.0,South University-Montgomery,"Private, for-profit",5138,"Registered Nursing, Nursing Administration, Nursing Research and Clinical Nursing.",Bachelor's Degree,42965.0,79957.0,91363.0,AL,,,23872.0,18145.0,Private for-profit,AL,51,Other,23872.0
+101116.0,South University-Montgomery,"Private, for-profit",5202,"Business Administration, Management and Operations.",Bachelor's Degree,56667.0,47785.0,53445.0,AL,,,23872.0,18145.0,Private for-profit,AL,52,Business,23872.0
+101116.0,South University-Montgomery,"Private, for-profit",5203,Accounting and Related Services.,Bachelor's Degree,57500.0,,,AL,,,23872.0,18145.0,Private for-profit,AL,52,Business,23872.0
+101189.0,Faulkner University,"Private, nonprofit",113,Agriculture/Veterinary Preparatory Programs.,Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,1,Other,23416.0
+101189.0,Faulkner University,"Private, nonprofit",181,Veterinary Biomedical and Clinical Sciences.,Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,1,Other,23416.0
+101189.0,Faulkner University,"Private, nonprofit",1101,"Computer and Information Sciences, General.",Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,11,STEM,23416.0
+101189.0,Faulkner University,"Private, nonprofit",1107,Computer Science.,Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,11,STEM,23416.0
+101189.0,Faulkner University,"Private, nonprofit",1312,"Teacher Education and Professional Development, Specific Levels and Methods.",Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,13,Other,23416.0
+101189.0,Faulkner University,"Private, nonprofit",1313,"Teacher Education and Professional Development, Specific Subject Areas.",Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,13,Other,23416.0
+101189.0,Faulkner University,"Private, nonprofit",2200,Non-Professional Legal Studies.,Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,22,Other,23416.0
+101189.0,Faulkner University,"Private, nonprofit",2301,"English Language and Literature, General.",Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,23,Humanities,23416.0
+101189.0,Faulkner University,"Private, nonprofit",2401,"Liberal Arts and Sciences, General Studies and Humanities.",Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,24,Humanities,23416.0
+101189.0,Faulkner University,"Private, nonprofit",2601,"Biology, General.",Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,26,STEM,23416.0
+101189.0,Faulkner University,"Private, nonprofit",2602,"Biochemistry, Biophysics and Molecular Biology.",Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,26,STEM,23416.0
+101189.0,Faulkner University,"Private, nonprofit",2701,Mathematics.,Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,27,STEM,23416.0
+101189.0,Faulkner University,"Private, nonprofit",3000,"Multi-/Interdisciplinary Studies, General.",Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,30,Other,23416.0
+101189.0,Faulkner University,"Private, nonprofit",3105,"Sports, Kinesiology, and Physical Education/Fitness.",Bachelor's Degree,26000.0,,48561.0,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,31,Other,23416.0
+101189.0,Faulkner University,"Private, nonprofit",3902,Bible/Biblical Studies.,Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,39,Humanities,23416.0
+101189.0,Faulkner University,"Private, nonprofit",3906,Theological and Ministerial Studies.,Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,39,Humanities,23416.0
+101189.0,Faulkner University,"Private, nonprofit",3907,Pastoral Counseling and Specialized Ministries.,Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,39,Humanities,23416.0
+101189.0,Faulkner University,"Private, nonprofit",4228,"Clinical, Counseling and Applied Psychology.",Bachelor's Degree,31175.0,33915.0,39459.0,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,42,Other,23416.0
+101189.0,Faulkner University,"Private, nonprofit",4299,"Psychology, Other.",Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,42,Other,23416.0
+101189.0,Faulkner University,"Private, nonprofit",4301,Criminal Justice and Corrections.,Bachelor's Degree,26750.0,64041.0,60384.0,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,43,Other,23416.0
+101189.0,Faulkner University,"Private, nonprofit",4302,Fire Protection.,Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,43,Other,23416.0
+101189.0,Faulkner University,"Private, nonprofit",4501,"Social Sciences, General.",Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,45,Other,23416.0
+101189.0,Faulkner University,"Private, nonprofit",5005,Drama/Theatre Arts and Stagecraft.,Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,50,Humanities,23416.0
+101189.0,Faulkner University,"Private, nonprofit",5009,Music.,Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,50,Humanities,23416.0
+101189.0,Faulkner University,"Private, nonprofit",5100,"Health Services/Allied Health/Health Sciences, General.",Bachelor's Degree,25808.0,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,51,Other,23416.0
+101189.0,Faulkner University,"Private, nonprofit",5102,Communication Disorders Sciences and Services.,Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,51,Other,23416.0
+101189.0,Faulkner University,"Private, nonprofit",5111,Health/Medical Preparatory Programs.,Bachelor's Degree,,,,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,51,Other,23416.0
+101189.0,Faulkner University,"Private, nonprofit",5201,"Business/Commerce, General.",Bachelor's Degree,25222.0,54870.0,61286.0,AL,0.73066169617893,,23416.0,26590.0,Private nonprofit,AL,52,Business,23416.0
